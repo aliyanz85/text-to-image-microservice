@@ -1,0 +1,22 @@
+// Text-to-Image Service Definition
+// Author: Aliyan Zafar
+// Description: Protocol Buffer service contract for the distributed
+//              image generation microservice.
+
+syntax = "proto3";
+
+package generate;
+
+service ImageGenerator {
+  rpc GenerateImage (TextPrompt) returns (ImageResponse);
+}
+
+message TextPrompt {
+  string prompt = 1;
+}
+
+message ImageResponse {
+  string image_url = 1;
+  string status = 2;
+  string message = 3;
+}
