@@ -66,7 +66,7 @@ This is the kind of system design that differentiates an AI Engineer from a data
 ## Project Structure
 
 ```
-nlp_project/
+text-to-image-microservice/
 ├── app/
 │   ├── server.py          # Async gRPC server with input validation
 │   ├── model.py           # Inference engine (model integration layer)
@@ -92,8 +92,8 @@ nlp_project/
 ### Installation
 
 ```bash
-git clone https://github.com/aliyanzafar/nlp_project.git
-cd nlp_project
+git clone https://github.com/aliyanzafar/text-to-image-microservice.git
+cd text-to-image-microservice
 pip install -r requirements.txt
 ```
 
